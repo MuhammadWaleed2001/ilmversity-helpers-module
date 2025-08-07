@@ -1,0 +1,27 @@
+{
+  "name": "@ilmversity/helpers-module",
+  "version": "1.0.0",
+  "description": "Utility helper functions for Ilmversity portal",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "build": "echo 'Build script for helpers module'",
+    "test": "echo 'Test script for helpers module'"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "lodash": "^4.17.21"
+  },
+  "peerDependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "keywords": [
+    "react",
+    "helpers",
+    "utilities",
+    "ilmversity"
+  ],
+  "author": "Ilmversity Team",
+  "license": "MIT"
+}
